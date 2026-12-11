@@ -4,11 +4,13 @@
     "contest_type": "us_house",
     "year": 2026,
     "district_count": 11,
-    "input_votes": 3654420,
-    "matched_votes": 3654420,
-    "direct_matched_votes": 3654420,
+    "input_votes": 3654421,
+    "matched_votes": 3654421,
+    "direct_matched_votes": 3654421,
     "same_year_assignment_votes": 0,
     "same_year_assignment_coverage_pct": 0.0,
+    "prior_year_assignment_votes": 0,
+    "prior_year_assignment_coverage_pct": 0.0,
     "allocated_votes": 0,
     "match_coverage_pct": 100.0,
     "direct_match_coverage_pct": 100.0
@@ -28,15 +30,15 @@
         "color": "#c6dbef"
       },
       "2": {
-        "dem_votes": 182932,
+        "dem_votes": 182933,
         "rep_votes": 152130,
         "other_votes": 8465,
-        "total_votes": 343527,
+        "total_votes": 343528,
         "dem_candidate": "Elaine G. Luria",
         "rep_candidate": "Jen A. Kiggans",
         "winner": "Democratic",
-        "margin": 30802,
-        "margin_pct": -8.966398565469381,
+        "margin": 30803,
+        "margin_pct": -8.966663561631075,
         "color": "#9ecae1"
       },
       "3": {
@@ -112,15 +114,15 @@
         "color": "#08306b"
       },
       "9": {
-        "dem_votes": 103148,
-        "rep_votes": 195487,
+        "dem_votes": 103147,
+        "rep_votes": 195488,
         "other_votes": 610,
         "total_votes": 299245,
         "dem_candidate": "Joy A. Powers",
         "rep_candidate": "H. Morgan Griffith",
         "winner": "Republican",
-        "margin": 92339,
-        "margin_pct": 30.857324266069607,
+        "margin": 92341,
+        "margin_pct": 30.857992614747115,
         "color": "#a50f15"
       },
       "10": {

@@ -24,6 +24,10 @@ import build_va_district_contests_from_crosswalks as district_builder
 CONTESTS = {
     "us_senate": (lambda office: office == "Member, United States Senate", "party"),
     "us_house": (lambda office: office.startswith("Member, House of Representatives"), "party"),
+    "state_house_20_official": (
+        lambda office: office == "Member, House of Delegates (20th District)",
+        "party",
+    ),
     "constitutional_amendment_1": (lambda office: office == "Proposed Constitutional Amendment Question 1", "choice"),
     "constitutional_amendment_2": (lambda office: office == "Proposed Constitutional Amendment Question 2", "choice"),
     "constitutional_amendment_3": (lambda office: office == "Proposed Constitutional Amendment Question 3", "choice"),

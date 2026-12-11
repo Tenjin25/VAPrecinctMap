@@ -1,5 +1,12 @@
 # Change history
 
+## 2026-12-10: Certified November results and DRA imports
+
+- Replace the November 20 media export with Virginia's [December 7 official export](https://enr.elections.virginia.gov/cdn/results/virginia/export-2026-November-General.json). The corrected statewide totals add one Mizusawa vote and one No vote to each of the three November constitutional amendments; VA-02 and VA-09 U.S. House totals also change slightly.
+- Rebuild the 2026 county and district contest files and reconcile all three Senate district scopes to the certified statewide totals. HD-59's Senate projection remains Warner +29 votes; the latest precinct corrections do not affect it.
+- Refresh the five 2026 block-level DRA imports for U.S. Senate, U.S. House, and the November amendments. Add a separate certified HD-20 block-level DRA import (`2026_va_state_house_20_official_dra.csv`) with 16,825 Democratic, 7,150 Republican, and 54 other votes. The previously retained HD-20 district file represented an earlier 14,675-vote snapshot; its certified total is 24,029.
+- Bump the application and data cache token to `2026-12-10-certified-2026-results-v1`.
+
 ## 2026-11-27: 2026 U.S. Senate district precinct assignments
 
 - Reused the official 2025 House of Delegates precinct assignments for the 2026 statewide-race House projections after any same-year House assignment. Together these assignments cover 99.74% of 2026 Senate votes; the remaining precincts use the existing geographic fallback.

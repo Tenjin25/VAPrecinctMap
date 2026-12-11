@@ -60,7 +60,7 @@
       "file": "constitutional_amendment_1_2026.json",
       "rows": 133,
       "dem_total": 2260197,
-      "rep_total": 1335081,
+      "rep_total": 1335082,
       "major_party_contested": true
     },
     {
@@ -69,7 +69,7 @@
       "file": "constitutional_amendment_2_2026.json",
       "rows": 133,
       "dem_total": 2100170,
-      "rep_total": 1528110,
+      "rep_total": 1528111,
       "major_party_contested": true
     },
     {
@@ -78,7 +78,7 @@
       "file": "constitutional_amendment_3_2026.json",
       "rows": 133,
       "dem_total": 2061817,
-      "rep_total": 1559114,
+      "rep_total": 1559115,
       "major_party_contested": true
     },
     {
@@ -276,7 +276,7 @@
       "file": "us_senate_2026.json",
       "rows": 133,
       "dem_total": 2251718,
-      "rep_total": 1393863,
+      "rep_total": 1393864,
       "major_party_contested": true
     }
   ]

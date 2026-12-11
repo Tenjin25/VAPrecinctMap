@@ -958,14 +958,14 @@
       "locality": "LEE COUNTY",
       "county": "LEE COUNTY",
       "dem_votes": 1612,
-      "rep_votes": 4970,
+      "rep_votes": 4971,
       "other_votes": 0,
-      "total_votes": 6582,
+      "total_votes": 6583,
       "dem_candidate": "Yes",
       "rep_candidate": "No",
       "winner": "No",
-      "margin": 3358,
-      "margin_pct": 51.01792768155576,
+      "margin": 3359,
+      "margin_pct": 51.02536837308218,
       "color": "#dc2626"
     },
     {

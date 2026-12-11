@@ -67,7 +67,7 @@
       "file": "congressional_constitutional_amendment_1_2026.json",
       "rows": 11,
       "dem_total": 2260197,
-      "rep_total": 1335081,
+      "rep_total": 1335082,
       "major_party_contested": true
     },
     {
@@ -77,7 +77,7 @@
       "file": "congressional_constitutional_amendment_2_2026.json",
       "rows": 11,
       "dem_total": 2100170,
-      "rep_total": 1528110,
+      "rep_total": 1528111,
       "major_party_contested": true
     },
     {
@@ -87,7 +87,7 @@
       "file": "congressional_constitutional_amendment_3_2026.json",
       "rows": 11,
       "dem_total": 2061817,
-      "rep_total": 1559114,
+      "rep_total": 1559115,
       "major_party_contested": true
     },
     {
@@ -267,7 +267,7 @@
       "file": "congressional_us_house_2026.json",
       "rows": 11,
       "dem_total": 2156844,
-      "rep_total": 1436523,
+      "rep_total": 1436524,
       "major_party_contested": true
     },
     {
@@ -337,7 +337,7 @@
       "file": "congressional_us_senate_2026.json",
       "rows": 11,
       "dem_total": 2251718,
-      "rep_total": 1393863,
+      "rep_total": 1393864,
       "major_party_contested": true
     },
     {
@@ -407,7 +407,7 @@
       "file": "state_house_constitutional_amendment_1_2026.json",
       "rows": 100,
       "dem_total": 2260197,
-      "rep_total": 1335081,
+      "rep_total": 1335082,
       "major_party_contested": true
     },
     {
@@ -417,7 +417,7 @@
       "file": "state_house_constitutional_amendment_2_2026.json",
       "rows": 100,
       "dem_total": 2100170,
-      "rep_total": 1528110,
+      "rep_total": 1528111,
       "major_party_contested": true
     },
     {
@@ -427,7 +427,7 @@
       "file": "state_house_constitutional_amendment_3_2026.json",
       "rows": 100,
       "dem_total": 2061817,
-      "rep_total": 1559114,
+      "rep_total": 1559115,
       "major_party_contested": true
     },
     {
@@ -606,8 +606,8 @@
       "year": 2026,
       "file": "state_house_state_house_2026.json",
       "rows": 1,
-      "dem_total": 10194,
-      "rep_total": 4481,
+      "dem_total": 16825,
+      "rep_total": 7150,
       "major_party_contested": true
     },
     {
@@ -677,7 +677,7 @@
       "file": "state_house_us_senate_2026.json",
       "rows": 100,
       "dem_total": 2251718,
-      "rep_total": 1393863,
+      "rep_total": 1393864,
       "major_party_contested": true
     },
     {
@@ -747,7 +747,7 @@
       "file": "state_senate_constitutional_amendment_1_2026.json",
       "rows": 40,
       "dem_total": 2260197,
-      "rep_total": 1335081,
+      "rep_total": 1335082,
       "major_party_contested": true
     },
     {
@@ -757,7 +757,7 @@
       "file": "state_senate_constitutional_amendment_2_2026.json",
       "rows": 40,
       "dem_total": 2100170,
-      "rep_total": 1528110,
+      "rep_total": 1528111,
       "major_party_contested": true
     },
     {
@@ -767,7 +767,7 @@
       "file": "state_senate_constitutional_amendment_3_2026.json",
       "rows": 40,
       "dem_total": 2061817,
-      "rep_total": 1559114,
+      "rep_total": 1559115,
       "major_party_contested": true
     },
     {
@@ -997,7 +997,7 @@
       "file": "state_senate_us_senate_2026.json",
       "rows": 40,
       "dem_total": 2251718,
-      "rep_total": 1393863,
+      "rep_total": 1393864,
       "major_party_contested": true
     }
   ]

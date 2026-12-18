@@ -28,20 +28,21 @@
     ],
     "exact_locality_cluster_districts": [],
     "protected_benchmark_districts": [],
-    "locality_cluster_constraints": []
+    "locality_cluster_constraints": [],
+    "hanover_congressional_split_method": "Official SCV blocks exclude VA-04; 2024-2025 use 2026 House precinct assignments for matching Hanover precinct codes."
   },
   "general": {
     "results": {
       "1": {
-        "dem_votes": 189598,
-        "rep_votes": 194902,
+        "dem_votes": 189612,
+        "rep_votes": 194924,
         "other_votes": 0,
-        "total_votes": 384500,
+        "total_votes": 384536,
         "dem_candidate": "Ghazala F. Hashmi",
         "rep_candidate": "John J. Reid, II",
         "winner": "Republican",
-        "margin": 5304,
-        "margin_pct": 1.3794538361508453,
+        "margin": 5312,
+        "margin_pct": 1.3814051220171844,
         "color": "#fcae91"
       },
       "10": {
@@ -93,27 +94,27 @@
         "color": "#08306b"
       },
       "4": {
-        "dem_votes": 214082,
-        "rep_votes": 99059,
+        "dem_votes": 214079,
+        "rep_votes": 99050,
         "other_votes": 0,
-        "total_votes": 313141,
+        "total_votes": 313129,
         "dem_candidate": "Ghazala F. Hashmi",
         "rep_candidate": "John J. Reid, II",
         "winner": "Democratic",
-        "margin": 115023,
-        "margin_pct": -36.73201529023667,
+        "margin": 115029,
+        "margin_pct": -36.73533910944052,
         "color": "#08519c"
       },
       "5": {
-        "dem_votes": 152164,
-        "rep_votes": 185549,
+        "dem_votes": 152153,
+        "rep_votes": 185536,
         "other_votes": 0,
-        "total_votes": 337713,
+        "total_votes": 337689,
         "dem_candidate": "Ghazala F. Hashmi",
         "rep_candidate": "John J. Reid, II",
         "winner": "Republican",
-        "margin": 33385,
-        "margin_pct": 9.885612931690519,
+        "margin": 33383,
+        "margin_pct": 9.885723254236886,
         "color": "#fb6a4a"
       },
       "6": {

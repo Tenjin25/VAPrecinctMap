@@ -308,6 +308,44 @@ def load_whole_congressional_localities(
     }
 
 
+def constrain_hanover_congressional_mapping(
+    mapping: dict[str, dict], official_assignments_csv: Path, block_vap_csv: Path,
+) -> None:
+    """Remove district-overlay slivers outside Hanover's official CDs."""
+    assignments = pd.read_csv(
+        official_assignments_csv, dtype=str, usecols=["block_geoid20", "cd"],
+    )
+    vap = pd.read_csv(
+        block_vap_csv, dtype={"block_geoid20": str},
+        usecols=["block_geoid20", "voting_age_population_2020"],
+    )
+    hanover = assignments[assignments["block_geoid20"].str.startswith("51085")]
+    hanover = hanover.merge(vap, on="block_geoid20", how="left")
+    hanover["vap"] = pd.to_numeric(
+        hanover["voting_age_population_2020"], errors="coerce"
+    ).fillna(0)
+    allowed = {
+        normalize_district_id(district)
+        for district, total in hanover.groupby("cd")["vap"].sum().items()
+        if total > 0
+    }
+    if allowed != {"1", "5"}:
+        raise ValueError(f"Unexpected official Hanover congressional districts: {allowed}")
+
+    for (county, code), splits in list(mapping["precinct_map"].items()):
+        if county != "HANOVER COUNTY":
+            continue
+        kept = [(district, share) for district, share in splits if district in allowed]
+        if not kept:
+            raise ValueError(f"Hanover precinct {code} has no official congressional district")
+        mapping["precinct_map"][(county, code)] = normalize_weight_pairs(kept)
+    if "HANOVER COUNTY" in mapping["county_weights"]:
+        mapping["county_weights"]["HANOVER COUNTY"] = normalize_weight_pairs(
+            [(district, share) for district, share in mapping["county_weights"]["HANOVER COUNTY"]
+             if district in allowed]
+        )
+
+
 def load_block_weights(tabblock_zip: Path) -> pd.DataFrame:
     shp = find_member(tabblock_zip, ".shp")
     uri = f"zip://{tabblock_zip.resolve().as_posix()}!{shp}"
@@ -666,6 +704,9 @@ def build_all_scope_mappings(
         congressional_map = build_scope_mapping_from_precinct_overlay(
             precinct_polys, cd_polys, cd_col, minimum_overlay_share,
             whole_congressional_localities,
+        )
+        constrain_hanover_congressional_mapping(
+            congressional_map, official_assignments_csv, block_vap_csv,
         )
         sldl_polys = gpd.read_file(state_house_geojson)
         sldu_polys = gpd.read_file(state_senate_geojson)
@@ -1300,8 +1341,8 @@ def build_district_contests(
                             # District returns provide an official precinct-to-district
                             # assignment. Prefer the same year, then the latest
                             # legislative returns for the unchanged 2026 plan.
-                            if not splits and (scope in {"state_house", "state_senate"} or (scope == "congressional" and year == 2026)):
-                                assignment_years = [year]
+                            if not splits and (scope in {"state_house", "state_senate"} or (scope == "congressional" and (year == 2026 or (county == "HANOVER COUNTY" and year in {2024, 2025})))):
+                                assignment_years = [2026] if scope == "congressional" and county == "HANOVER COUNTY" and year in {2024, 2025} else [year]
                                 if scope == "state_house" and year == 2026:
                                     assignment_years.append(2025)
                                 elif scope == "state_senate" and year == 2026:

@@ -1,5 +1,12 @@
 # Change history
 
+## 2026-12-18: Hanover congressional split correction
+
+- Official 2021 block assignments put Hanover County in VA-01 and VA-05. The precinct/district polygon overlay also gave small slivers of Hanover precincts 301, 403, and 404 to VA-04. The builder now filters those slivers against the official block assignments.
+- The 2024 and 2025 Hanover precinct codes match the 2026 U.S. House returns, so those congressional projections use the recorded House assignment for each precinct. A [focused audit](Data/benchmarks/hanover_congressional_split_audit.json) corrected five statewide contest slices. The largest margin change was 0.0034 percentage points (VA-04, 2025 governor); no winner changed, and statewide party totals remain exact.
+- Earlier years had no Hanover-only vote changes under this check. The published 2020 congressional presidential and Senate slices already use block-disaggregated results joined to official district assignments, so they were retained.
+- Bump the application and data cache token to `2026-12-18-hanover-congressional-v1`.
+
 ## 2026-12-10: Certified November results and DRA imports
 
 - Replace the November 20 media export with Virginia's [December 7 official export](https://enr.elections.virginia.gov/cdn/results/virginia/export-2026-November-General.json). The corrected statewide totals add one Mizusawa vote and one No vote to each of the three November constitutional amendments; VA-02 and VA-09 U.S. House totals also change slightly.

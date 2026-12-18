@@ -28,20 +28,21 @@
     ],
     "exact_locality_cluster_districts": [],
     "protected_benchmark_districts": [],
-    "locality_cluster_constraints": []
+    "locality_cluster_constraints": [],
+    "hanover_congressional_split_method": "Official SCV blocks exclude VA-04; 2024-2025 use 2026 House precinct assignments for matching Hanover precinct codes."
   },
   "general": {
     "results": {
       "1": {
-        "dem_votes": 176296,
-        "rep_votes": 204903,
+        "dem_votes": 176308,
+        "rep_votes": 204926,
         "other_votes": 0,
-        "total_votes": 381199,
+        "total_votes": 381234,
         "dem_candidate": "Jay C. Jones",
         "rep_candidate": "Jason S. Miyares",
         "winner": "Republican",
-        "margin": 28607,
-        "margin_pct": 7.504479287721113,
+        "margin": 28618,
+        "margin_pct": 7.50667568999617,
         "color": "#fb6a4a"
       },
       "10": {
@@ -93,27 +94,27 @@
         "color": "#08519c"
       },
       "4": {
-        "dem_votes": 206530,
-        "rep_votes": 104675,
+        "dem_votes": 206527,
+        "rep_votes": 104666,
         "other_votes": 0,
-        "total_votes": 311205,
+        "total_votes": 311193,
         "dem_candidate": "Jay C. Jones",
         "rep_candidate": "Jason S. Miyares",
         "winner": "Democratic",
-        "margin": 101855,
-        "margin_pct": -32.72922992882505,
+        "margin": 101861,
+        "margin_pct": -32.73242007371631,
         "color": "#08519c"
       },
       "5": {
-        "dem_votes": 144620,
-        "rep_votes": 191721,
+        "dem_votes": 144611,
+        "rep_votes": 191707,
         "other_votes": 0,
-        "total_votes": 336341,
+        "total_votes": 336318,
         "dem_candidate": "Jay C. Jones",
         "rep_candidate": "Jason S. Miyares",
         "winner": "Republican",
-        "margin": 47101,
-        "margin_pct": 14.003942427476876,
+        "margin": 47096,
+        "margin_pct": 14.003413436093222,
         "color": "#ef3b2c"
       },
       "6": {

@@ -28,20 +28,21 @@
     ],
     "exact_locality_cluster_districts": [],
     "protected_benchmark_districts": [],
-    "locality_cluster_constraints": []
+    "locality_cluster_constraints": [],
+    "hanover_congressional_split_method": "Official SCV blocks exclude VA-04; 2024-2025 use 2026 House precinct assignments for matching Hanover precinct codes."
   },
   "general": {
     "results": {
       "1": {
-        "dem_votes": 229031,
-        "rep_votes": 241567,
+        "dem_votes": 229049,
+        "rep_votes": 241593,
         "other_votes": 537,
-        "total_votes": 471135,
+        "total_votes": 471179,
         "dem_candidate": "Timothy M. Kaine",
         "rep_candidate": "Hung Cao",
         "winner": "Republican",
-        "margin": 12536,
-        "margin_pct": 2.6608084731552526,
+        "margin": 12544,
+        "margin_pct": 2.6622578680289233,
         "color": "#fcae91"
       },
       "10": {
@@ -93,27 +94,27 @@
         "color": "#08519c"
       },
       "4": {
-        "dem_votes": 257425,
-        "rep_votes": 127023,
+        "dem_votes": 257421,
+        "rep_votes": 127013,
         "other_votes": 597,
-        "total_votes": 385045,
+        "total_votes": 385031,
         "dem_candidate": "Timothy M. Kaine",
         "rep_candidate": "Hung Cao",
         "winner": "Democratic",
-        "margin": 130402,
-        "margin_pct": -33.866690906257716,
+        "margin": 130408,
+        "margin_pct": -33.86948063922126,
         "color": "#08519c"
       },
       "5": {
-        "dem_votes": 195449,
-        "rep_votes": 235242,
+        "dem_votes": 195435,
+        "rep_votes": 235226,
         "other_votes": 594,
-        "total_votes": 431285,
+        "total_votes": 431255,
         "dem_candidate": "Timothy M. Kaine",
         "rep_candidate": "Hung Cao",
         "winner": "Republican",
-        "margin": 39793,
-        "margin_pct": 9.226613492238311,
+        "margin": 39791,
+        "margin_pct": 9.226791573431033,
         "color": "#fb6a4a"
       },
       "6": {

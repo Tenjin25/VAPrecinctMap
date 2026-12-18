@@ -34,20 +34,21 @@
     ],
     "exact_locality_cluster_districts": [],
     "protected_benchmark_districts": [],
-    "locality_cluster_constraints": []
+    "locality_cluster_constraints": [],
+    "hanover_congressional_split_method": "Official SCV blocks exclude VA-04; 2024-2025 use 2026 House precinct assignments for matching Hanover precinct codes."
   },
   "general": {
     "results": {
       "1": {
-        "dem_votes": 203438,
-        "rep_votes": 194543,
+        "dem_votes": 203453,
+        "rep_votes": 194564,
         "other_votes": 0,
-        "total_votes": 397981,
+        "total_votes": 398017,
         "dem_candidate": "Abigail D. Spanberger",
         "rep_candidate": "Winsome Earle-Sears",
         "winner": "Democratic",
-        "margin": 8895,
-        "margin_pct": -2.2350313205906818,
+        "margin": 8889,
+        "margin_pct": -2.2333216922895254,
         "color": "#c6dbef"
       },
       "2": {
@@ -75,27 +76,27 @@
         "color": "#08306b"
       },
       "4": {
-        "dem_votes": 199310,
-        "rep_votes": 92237,
+        "dem_votes": 199306,
+        "rep_votes": 92228,
         "other_votes": 0,
-        "total_votes": 291547,
+        "total_votes": 291534,
         "dem_candidate": "Abigail D. Spanberger",
         "rep_candidate": "Winsome Earle-Sears",
         "winner": "Democratic",
-        "margin": 107073,
-        "margin_pct": -36.72581093271411,
+        "margin": 107078,
+        "margin_pct": -36.72916366530148,
         "color": "#08519c"
       },
       "5": {
-        "dem_votes": 156226,
-        "rep_votes": 182139,
+        "dem_votes": 156215,
+        "rep_votes": 182127,
         "other_votes": 0,
-        "total_votes": 338365,
+        "total_votes": 338342,
         "dem_candidate": "Abigail D. Spanberger",
         "rep_candidate": "Winsome Earle-Sears",
         "winner": "Republican",
-        "margin": 25913,
-        "margin_pct": 7.6582979918135745,
+        "margin": 25912,
+        "margin_pct": 7.658523032907532,
         "color": "#fb6a4a"
       },
       "6": {

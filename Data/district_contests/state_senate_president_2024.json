@@ -299,7 +299,7 @@
         "winner": "Democratic",
         "margin": 31417,
         "margin_pct": -25.5252595830422,
-        "color": "#3182bd"
+        "color": "#2876b5"
       },
       "12": {
         "dem_votes": 67482,
@@ -323,7 +323,7 @@
         "winner": "Democratic",
         "margin": 22213,
         "margin_pct": -21.689629246287094,
-        "color": "#3182bd"
+        "color": "#2876b5"
       },
       "14": {
         "dem_votes": 92773,
@@ -347,7 +347,7 @@
         "winner": "Democratic",
         "margin": 28884,
         "margin_pct": -29.023895174742258,
-        "color": "#3182bd"
+        "color": "#2876b5"
       },
       "16": {
         "dem_votes": 69802,
@@ -359,7 +359,7 @@
         "winner": "Democratic",
         "margin": 21694,
         "margin_pct": -17.99510596823027,
-        "color": "#6baed6"
+        "color": "#3f8fc9"
       },
       "17": {
         "dem_votes": 62153,
@@ -371,7 +371,7 @@
         "winner": "Democratic",
         "margin": 5590,
         "margin_pct": -4.6479529051784345,
-        "color": "#c6dbef"
+        "color": "#9ecae1"
       },
       "18": {
         "dem_votes": 58942,
@@ -383,7 +383,7 @@
         "winner": "Democratic",
         "margin": 24745,
         "margin_pct": -26.144792172939162,
-        "color": "#3182bd"
+        "color": "#2876b5"
       },
       "19": {
         "dem_votes": 50996,
@@ -395,7 +395,7 @@
         "winner": "Republican",
         "margin": 14248,
         "margin_pct": 12.063330793328253,
-        "color": "#ef3b2c"
+        "color": "#e93a2d"
       },
       "2": {
         "dem_votes": 36442,
@@ -443,7 +443,7 @@
         "winner": "Democratic",
         "margin": 13702,
         "margin_pct": -14.677935962121454,
-        "color": "#6baed6"
+        "color": "#3f8fc9"
       },
       "23": {
         "dem_votes": 63103,
@@ -467,7 +467,7 @@
         "winner": "Democratic",
         "margin": 8432,
         "margin_pct": -8.0998261303926,
-        "color": "#9ecae1"
+        "color": "#5b9fd0"
       },
       "25": {
         "dem_votes": 51774,
@@ -479,7 +479,7 @@
         "winner": "Republican",
         "margin": 19022,
         "margin_pct": 15.317469903772599,
-        "color": "#ef3b2c"
+        "color": "#e93a2d"
       },
       "26": {
         "dem_votes": 57247,
@@ -491,7 +491,7 @@
         "winner": "Republican",
         "margin": 27764,
         "margin_pct": 19.223685485992828,
-        "color": "#ef3b2c"
+        "color": "#e93a2d"
       },
       "27": {
         "dem_votes": 58853,
@@ -503,7 +503,7 @@
         "winner": "Democratic",
         "margin": 3533,
         "margin_pct": -3.0315511279292267,
-        "color": "#c6dbef"
+        "color": "#9ecae1"
       },
       "28": {
         "dem_votes": 45744,
@@ -527,7 +527,7 @@
         "winner": "Democratic",
         "margin": 17053,
         "margin_pct": -16.796351745331336,
-        "color": "#6baed6"
+        "color": "#3f8fc9"
       },
       "3": {
         "dem_votes": 42382,
@@ -551,7 +551,7 @@
         "winner": "Democratic",
         "margin": 8141,
         "margin_pct": -8.609712762807225,
-        "color": "#9ecae1"
+        "color": "#5b9fd0"
       },
       "31": {
         "dem_votes": 70947,
@@ -563,7 +563,7 @@
         "winner": "Democratic",
         "margin": 11469,
         "margin_pct": -8.524285555018766,
-        "color": "#9ecae1"
+        "color": "#5b9fd0"
       },
       "32": {
         "dem_votes": 64187,
@@ -575,7 +575,7 @@
         "winner": "Democratic",
         "margin": 23322,
         "margin_pct": -21.298435630724832,
-        "color": "#3182bd"
+        "color": "#2876b5"
       },
       "33": {
         "dem_votes": 69770,
@@ -587,7 +587,7 @@
         "winner": "Democratic",
         "margin": 32959,
         "margin_pct": -29.850110945070867,
-        "color": "#3182bd"
+        "color": "#2876b5"
       },
       "34": {
         "dem_votes": 69964,
@@ -623,7 +623,7 @@
         "winner": "Democratic",
         "margin": 29820,
         "margin_pct": -26.307431717128942,
-        "color": "#3182bd"
+        "color": "#2876b5"
       },
       "37": {
         "dem_votes": 76992,
@@ -671,7 +671,7 @@
         "winner": "Republican",
         "margin": 526,
         "margin_pct": 0.48380717616651797,
-        "color": "#fcae91"
+        "color": "#f7f7f7"
       },
       "40": {
         "dem_votes": 100562,

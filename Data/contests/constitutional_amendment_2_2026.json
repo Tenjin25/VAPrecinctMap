@@ -14,7 +14,7 @@
       "winner": "No",
       "margin": 596,
       "margin_pct": 4.251069900142653,
-      "color": "#dc2626"
+      "color": "#fcae91"
     },
     {
       "locality": "ALBEMARLE COUNTY",
@@ -28,7 +28,7 @@
       "winner": "Yes",
       "margin": 27801,
       "margin_pct": -46.467432181717896,
-      "color": "#16a34a"
+      "color": "#08306b"
     },
     {
       "locality": "ALEXANDRIA CITY",
@@ -42,7 +42,7 @@
       "winner": "Yes",
       "margin": 44142,
       "margin_pct": -65.05438146608896,
-      "color": "#16a34a"
+      "color": "#08306b"
     },
     {
       "locality": "ALLEGHANY COUNTY",
@@ -56,7 +56,7 @@
       "winner": "No",
       "margin": 1905,
       "margin_pct": 32.670210941519464,
-      "color": "#dc2626"
+      "color": "#a50f15"
     },
     {
       "locality": "AMELIA COUNTY",
@@ -70,7 +70,7 @@
       "winner": "No",
       "margin": 2455,
       "margin_pct": 38.29355794727812,
-      "color": "#dc2626"
+      "color": "#a50f15"
     },
     {
       "locality": "AMHERST COUNTY",
@@ -84,7 +84,7 @@
       "winner": "No",
       "margin": 4082,
       "margin_pct": 29.182156133828997,
-      "color": "#dc2626"
+      "color": "#cb181d"
     },
     {
       "locality": "APPOMATTOX COUNTY",
@@ -98,7 +98,7 @@
       "winner": "No",
       "margin": 3924,
       "margin_pct": 49.70863947301748,
-      "color": "#dc2626"
+      "color": "#67000d"
     },
     {
       "locality": "ARLINGTON COUNTY",
@@ -112,7 +112,7 @@
       "winner": "Yes",
       "margin": 73746,
       "margin_pct": -69.52447394222791,
-      "color": "#16a34a"
+      "color": "#08306b"
     },
     {
       "locality": "AUGUSTA COUNTY",
@@ -126,7 +126,7 @@
       "winner": "No",
       "margin": 11929,
       "margin_pct": 34.305351853449515,
-      "color": "#dc2626"
+      "color": "#a50f15"
     },
     {
       "locality": "BATH COUNTY",
@@ -140,7 +140,7 @@
       "winner": "No",
       "margin": 737,
       "margin_pct": 39.64497041420118,
-      "color": "#dc2626"
+      "color": "#a50f15"
     },
     {
       "locality": "BEDFORD COUNTY",
@@ -154,7 +154,7 @@
       "winner": "No",
       "margin": 17064,
       "margin_pct": 42.29834911506619,
-      "color": "#dc2626"
+      "color": "#67000d"
     },
     {
       "locality": "BLAND COUNTY",
@@ -168,7 +168,7 @@
       "winner": "No",
       "margin": 1543,
       "margin_pct": 61.7941529835803,
-      "color": "#dc2626"
+      "color": "#67000d"
     },
     {
       "locality": "BOTETOURT COUNTY",
@@ -182,7 +182,7 @@
       "winner": "No",
       "margin": 5321,
       "margin_pct": 30.69866728206312,
-      "color": "#dc2626"
+      "color": "#a50f15"
     },
     {
       "locality": "BRISTOL CITY",
@@ -196,7 +196,7 @@
       "winner": "No",
       "margin": 1058,
       "margin_pct": 21.49532710280374,
-      "color": "#dc2626"
+      "color": "#cb181d"
     },
     {
       "locality": "BRUNSWICK COUNTY",
@@ -210,7 +210,7 @@
       "winner": "Yes",
       "margin": 27,
       "margin_pct": -0.45158053186151526,
-      "color": "#16a34a"
+      "color": "#f7f7f7"
     },
     {
       "locality": "BUCHANAN COUNTY",
@@ -224,7 +224,7 @@
       "winner": "No",
       "margin": 3740,
       "margin_pct": 69.25925925925925,
-      "color": "#dc2626"
+      "color": "#67000d"
     },
     {
       "locality": "BUCKINGHAM COUNTY",
@@ -238,7 +238,7 @@
       "winner": "No",
       "margin": 1421,
       "margin_pct": 22.82730923694779,
-      "color": "#dc2626"
+      "color": "#cb181d"
     },
     {
       "locality": "BUENA VISTA CITY",
@@ -252,7 +252,7 @@
       "winner": "No",
       "margin": 515,
       "margin_pct": 26.28892291985707,
-      "color": "#dc2626"
+      "color": "#cb181d"
     },
     {
       "locality": "CAMPBELL COUNTY",
@@ -266,7 +266,7 @@
       "winner": "No",
       "margin": 11816,
       "margin_pct": 48.03252032520325,
-      "color": "#dc2626"
+      "color": "#67000d"
     },
     {
       "locality": "CAROLINE COUNTY",
@@ -280,7 +280,7 @@
       "winner": "Yes",
       "margin": 228,
       "margin_pct": -1.6683740670276601,
-      "color": "#16a34a"
+      "color": "#9ecae1"
     },
     {
       "locality": "CARROLL COUNTY",
@@ -294,7 +294,7 @@
       "winner": "No",
       "margin": 6020,
       "margin_pct": 51.58526135389888,
-      "color": "#dc2626"
+      "color": "#67000d"
     },
     {
       "locality": "CHARLES CITY COUNTY",
@@ -308,7 +308,7 @@
       "winner": "No",
       "margin": 99,
       "margin_pct": 2.942050520059435,
-      "color": "#dc2626"
+      "color": "#fcae91"
     },
     {
       "locality": "CHARLOTTE COUNTY",
@@ -322,7 +322,7 @@
       "winner": "No",
       "margin": 1890,
       "margin_pct": 39.52321204516939,
-      "color": "#dc2626"
+      "color": "#a50f15"
     },
     {
       "locality": "CHARLOTTESVILLE CITY",
@@ -336,7 +336,7 @@
       "winner": "Yes",
       "margin": 16027,
       "margin_pct": -74.74931206566858,
-      "color": "#16a34a"
+      "color": "#08306b"
     },
     {
       "locality": "CHESAPEAKE CITY",
@@ -350,7 +350,7 @@
       "winner": "Yes",
       "margin": 9796,
       "margin_pct": -9.60015680125441,
-      "color": "#16a34a"
+      "color": "#5b9fd0"
     },
     {
       "locality": "CHESTERFIELD COUNTY",
@@ -364,7 +364,7 @@
       "winner": "Yes",
       "margin": 35131,
       "margin_pct": -19.779075201135026,
-      "color": "#16a34a"
+      "color": "#3f8fc9"
     },
     {
       "locality": "CLARKE COUNTY",
@@ -378,7 +378,7 @@
       "winner": "Yes",
       "margin": 290,
       "margin_pct": -3.713188220230474,
-      "color": "#16a34a"
+      "color": "#9ecae1"
     },
     {
       "locality": "COLONIAL HEIGHTS CITY",
@@ -392,7 +392,7 @@
       "winner": "No",
       "margin": 1046,
       "margin_pct": 16.23215394165115,
-      "color": "#dc2626"
+      "color": "#e93a2d"
     },
     {
       "locality": "COVINGTON CITY",
@@ -406,7 +406,7 @@
       "winner": "No",
       "margin": 416,
       "margin_pct": 24.074074074074073,
-      "color": "#dc2626"
+      "color": "#cb181d"
     },
     {
       "locality": "CRAIG COUNTY",
@@ -420,7 +420,7 @@
       "winner": "No",
       "margin": 1176,
       "margin_pct": 50.42881646655232,
-      "color": "#dc2626"
+      "color": "#67000d"
     },
     {
       "locality": "CULPEPER COUNTY",
@@ -434,7 +434,7 @@
       "winner": "No",
       "margin": 2101,
       "margin_pct": 9.339022980841891,
-      "color": "#dc2626"
+      "color": "#f7634b"
     },
     {
       "locality": "CUMBERLAND COUNTY",
@@ -448,7 +448,7 @@
       "winner": "No",
       "margin": 966,
       "margin_pct": 22.01458523245214,
-      "color": "#dc2626"
+      "color": "#cb181d"
     },
     {
       "locality": "DANVILLE CITY",
@@ -462,7 +462,7 @@
       "winner": "No",
       "margin": 430,
       "margin_pct": 3.0819954128440368,
-      "color": "#dc2626"
+      "color": "#fcae91"
     },
     {
       "locality": "DICKENSON COUNTY",
@@ -476,7 +476,7 @@
       "winner": "No",
       "margin": 2606,
       "margin_pct": 53.075356415478616,
-      "color": "#dc2626"
+      "color": "#67000d"
     },
     {
       "locality": "DINWIDDIE COUNTY",
@@ -490,7 +490,7 @@
       "winner": "No",
       "margin": 2281,
       "margin_pct": 19.895333624073267,
-      "color": "#dc2626"
+      "color": "#e93a2d"
     },
     {
       "locality": "EMPORIA CITY",
@@ -504,7 +504,7 @@
       "winner": "No",
       "margin": 36,
       "margin_pct": 2.059496567505721,
-      "color": "#dc2626"
+      "color": "#fcae91"
     },
     {
       "locality": "ESSEX COUNTY",
@@ -518,7 +518,7 @@
       "winner": "No",
       "margin": 570,
       "margin_pct": 11.482675261885577,
-      "color": "#dc2626"
+      "color": "#e93a2d"
     },
     {
       "locality": "FAIRFAX CITY",
@@ -532,7 +532,7 @@
       "winner": "Yes",
       "margin": 4884,
       "margin_pct": -43.73209169054441,
-      "color": "#16a34a"
+      "color": "#08306b"
     },
     {
       "locality": "FAIRFAX COUNTY",
@@ -546,7 +546,7 @@
       "winner": "Yes",
       "margin": 202099,
       "margin_pct": -41.95946044143813,
-      "color": "#16a34a"
+      "color": "#08306b"
     },
     {
       "locality": "FALLS CHURCH CITY",
@@ -560,7 +560,7 @@
       "winner": "Yes",
       "margin": 5553,
       "margin_pct": -67.9598580345123,
-      "color": "#16a34a"
+      "color": "#08306b"
     },
     {
       "locality": "FAUQUIER COUNTY",
@@ -574,7 +574,7 @@
       "winner": "No",
       "margin": 1505,
       "margin_pct": 4.27398971970579,
-      "color": "#dc2626"
+      "color": "#fcae91"
     },
     {
       "locality": "FLOYD COUNTY",
@@ -588,7 +588,7 @@
       "winner": "No",
       "margin": 1814,
       "margin_pct": 24.051975603288252,
-      "color": "#dc2626"
+      "color": "#cb181d"
     },
     {
       "locality": "FLUVANNA COUNTY",
@@ -602,7 +602,7 @@
       "winner": "Yes",
       "margin": 1632,
       "margin_pct": -11.7359413202934,
-      "color": "#16a34a"
+      "color": "#3f8fc9"
     },
     {
       "locality": "FRANKLIN CITY",
@@ -616,7 +616,7 @@
       "winner": "Yes",
       "margin": 134,
       "margin_pct": -4.043452021726011,
-      "color": "#16a34a"
+      "color": "#9ecae1"
     },
     {
       "locality": "FRANKLIN COUNTY",
@@ -630,7 +630,7 @@
       "winner": "No",
       "margin": 8256,
       "margin_pct": 34.80313632914594,
-      "color": "#dc2626"
+      "color": "#a50f15"
     },
     {
       "locality": "FREDERICK COUNTY",
@@ -644,7 +644,7 @@
       "winner": "No",
       "margin": 2108,
       "margin_pct": 5.1730061349693255,
-      "color": "#dc2626"
+      "color": "#fcae91"
     },
     {
       "locality": "FREDERICKSBURG CITY",
@@ -658,7 +658,7 @@
       "winner": "Yes",
       "margin": 4835,
       "margin_pct": -44.26439622814245,
-      "color": "#16a34a"
+      "color": "#08306b"
     },
     {
       "locality": "GALAX CITY",
@@ -672,7 +672,7 @@
       "winner": "No",
       "margin": 617,
       "margin_pct": 32.1186881832379,
-      "color": "#dc2626"
+      "color": "#a50f15"
     },
     {
       "locality": "GILES COUNTY",
@@ -686,7 +686,7 @@
       "winner": "No",
       "margin": 2376,
       "margin_pct": 35.967302452316076,
-      "color": "#dc2626"
+      "color": "#a50f15"
     },
     {
       "locality": "GLOUCESTER COUNTY",
@@ -700,7 +700,7 @@
       "winner": "No",
       "margin": 3282,
       "margin_pct": 18.280049014147266,
-      "color": "#dc2626"
+      "color": "#e93a2d"
     },
     {
       "locality": "GOOCHLAND COUNTY",
@@ -714,7 +714,7 @@
       "winner": "Yes",
       "margin": 340,
       "margin_pct": -1.9285309132161088,
-      "color": "#16a34a"
+      "color": "#9ecae1"
     },
     {
       "locality": "GRAYSON COUNTY",
@@ -728,7 +728,7 @@
       "winner": "No",
       "margin": 3093,
       "margin_pct": 50.99752679307502,
-      "color": "#dc2626"
+      "color": "#67000d"
     },
     {
       "locality": "GREENE COUNTY",
@@ -742,7 +742,7 @@
       "winner": "No",
       "margin": 513,
       "margin_pct": 5.159408629186362,
-      "color": "#dc2626"
+      "color": "#fcae91"
     },
     {
       "locality": "GREENSVILLE COUNTY",
@@ -756,7 +756,7 @@
       "winner": "No",
       "margin": 584,
       "margin_pct": 18.1592039800995,
-      "color": "#dc2626"
+      "color": "#e93a2d"
     },
     {
       "locality": "HALIFAX COUNTY",
@@ -770,7 +770,7 @@
       "winner": "No",
       "margin": 4352,
       "margin_pct": 31.780341755513362,
-      "color": "#dc2626"
+      "color": "#a50f15"
     },
     {
       "locality": "HAMPTON CITY",
@@ -784,7 +784,7 @@
       "winner": "Yes",
       "margin": 13399,
       "margin_pct": -26.768554589951055,
-      "color": "#16a34a"
+      "color": "#2876b5"
     },
     {
       "locality": "HANOVER COUNTY",
@@ -798,7 +798,7 @@
       "winner": "No",
       "margin": 3631,
       "margin_pct": 5.916282404314601,
-      "color": "#dc2626"
+      "color": "#f7634b"
     },
     {
       "locality": "HARRISONBURG CITY",
@@ -812,7 +812,7 @@
       "winner": "Yes",
       "margin": 6820,
       "margin_pct": -46.62929030493642,
-      "color": "#16a34a"
+      "color": "#08306b"
     },
     {
       "locality": "HENRICO COUNTY",
@@ -826,7 +826,7 @@
       "winner": "Yes",
       "margin": 55631,
       "margin_pct": -36.01387962789132,
-      "color": "#16a34a"
+      "color": "#08519c"
     },
     {
       "locality": "HENRY COUNTY",
@@ -840,7 +840,7 @@
       "winner": "No",
       "margin": 7004,
       "margin_pct": 38.76466681425725,
-      "color": "#dc2626"
+      "color": "#a50f15"
     },
     {
       "locality": "HIGHLAND COUNTY",
@@ -854,7 +854,7 @@
       "winner": "No",
       "margin": 393,
       "margin_pct": 32.83208020050125,
-      "color": "#dc2626"
+      "color": "#a50f15"
     },
     {
       "locality": "HOPEWELL CITY",
@@ -868,7 +868,7 @@
       "winner": "Yes",
       "margin": 639,
       "margin_pct": -9.610467739509701,
-      "color": "#16a34a"
+      "color": "#5b9fd0"
     },
     {
       "locality": "ISLE OF WIGHT COUNTY",
@@ -882,7 +882,7 @@
       "winner": "No",
       "margin": 2346,
       "margin_pct": 11.344294003868471,
-      "color": "#dc2626"
+      "color": "#e93a2d"
     },
     {
       "locality": "JAMES CITY COUNTY",
@@ -896,7 +896,7 @@
       "winner": "Yes",
       "margin": 8709,
       "margin_pct": -19.785537406002227,
-      "color": "#16a34a"
+      "color": "#3f8fc9"
     },
     {
       "locality": "KING AND QUEEN COUNTY",
@@ -910,7 +910,7 @@
       "winner": "No",
       "margin": 671,
       "margin_pct": 20.095837076969154,
-      "color": "#dc2626"
+      "color": "#cb181d"
     },
     {
       "locality": "KING GEORGE COUNTY",
@@ -924,7 +924,7 @@
       "winner": "No",
       "margin": 715,
       "margin_pct": 6.001846722068329,
-      "color": "#dc2626"
+      "color": "#f7634b"
     },
     {
       "locality": "KING WILLIAM COUNTY",
@@ -938,7 +938,7 @@
       "winner": "No",
       "margin": 1926,
       "margin_pct": 21.262971958489732,
-      "color": "#dc2626"
+      "color": "#cb181d"
     },
     {
       "locality": "LANCASTER COUNTY",
@@ -952,7 +952,7 @@
       "winner": "Yes",
       "margin": 147,
       "margin_pct": -2.3690572119258664,
-      "color": "#16a34a"
+      "color": "#9ecae1"
     },
     {
       "locality": "LEE COUNTY",
@@ -966,7 +966,7 @@
       "winner": "No",
       "margin": 4066,
       "margin_pct": 61.624734768111544,
-      "color": "#dc2626"
+      "color": "#67000d"
     },
     {
       "locality": "LEXINGTON CITY",
@@ -980,7 +980,7 @@
       "winner": "Yes",
       "margin": 899,
       "margin_pct": -40.368208352043105,
-      "color": "#16a34a"
+      "color": "#08306b"
     },
     {
       "locality": "LOUDOUN COUNTY",
@@ -994,7 +994,7 @@
       "winner": "Yes",
       "margin": 55606,
       "margin_pct": -30.133853573944613,
-      "color": "#16a34a"
+      "color": "#08519c"
     },
     {
       "locality": "LOUISA COUNTY",
@@ -1008,7 +1008,7 @@
       "winner": "No",
       "margin": 2156,
       "margin_pct": 11.186053751167375,
-      "color": "#dc2626"
+      "color": "#e93a2d"
     },
     {
       "locality": "LUNENBURG COUNTY",
@@ -1022,7 +1022,7 @@
       "winner": "No",
       "margin": 1204,
       "margin_pct": 26.185297955632887,
-      "color": "#dc2626"
+      "color": "#cb181d"
     },
     {
       "locality": "LYNCHBURG CITY",
@@ -1036,7 +1036,7 @@
       "winner": "No",
       "margin": 2347,
       "margin_pct": 7.555612786916911,
-      "color": "#dc2626"
+      "color": "#f7634b"
     },
     {
       "locality": "MADISON COUNTY",
@@ -1050,7 +1050,7 @@
       "winner": "No",
       "margin": 1546,
       "margin_pct": 23.33232719589496,
-      "color": "#dc2626"
+      "color": "#cb181d"
     },
     {
       "locality": "MANASSAS CITY",
@@ -1064,7 +1064,7 @@
       "winner": "Yes",
       "margin": 3497,
       "margin_pct": -27.241567344395108,
-      "color": "#16a34a"
+      "color": "#2876b5"
     },
     {
       "locality": "MANASSAS PARK CITY",
@@ -1078,7 +1078,7 @@
       "winner": "Yes",
       "margin": 1525,
       "margin_pct": -33.23164088036609,
-      "color": "#16a34a"
+      "color": "#08519c"
     },
     {
       "locality": "MARTINSVILLE CITY",
@@ -1092,7 +1092,7 @@
       "winner": "Yes",
       "margin": 72,
       "margin_pct": -1.7316017316017316,
-      "color": "#16a34a"
+      "color": "#9ecae1"
     },
     {
       "locality": "MATHEWS COUNTY",
@@ -1106,7 +1106,7 @@
       "winner": "No",
       "margin": 1183,
       "margin_pct": 25.047639212365024,
-      "color": "#dc2626"
+      "color": "#cb181d"
     },
     {
       "locality": "MECKLENBURG COUNTY",
@@ -1120,7 +1120,7 @@
       "winner": "No",
       "margin": 3182,
       "margin_pct": 25.05511811023622,
-      "color": "#dc2626"
+      "color": "#cb181d"
     },
     {
       "locality": "MIDDLESEX COUNTY",
@@ -1134,7 +1134,7 @@
       "winner": "No",
       "margin": 759,
       "margin_pct": 12.905968372725726,
-      "color": "#dc2626"
+      "color": "#e93a2d"
     },
     {
       "locality": "MONTGOMERY COUNTY",
@@ -1148,7 +1148,7 @@
       "winner": "Yes",
       "margin": 9553,
       "margin_pct": -24.79431077889382,
-      "color": "#16a34a"
+      "color": "#2876b5"
     },
     {
       "locality": "NELSON COUNTY",
@@ -1162,7 +1162,7 @@
       "winner": "Yes",
       "margin": 490,
       "margin_pct": -6.285274499743458,
-      "color": "#16a34a"
+      "color": "#5b9fd0"
     },
     {
       "locality": "NEW KENT COUNTY",
@@ -1176,7 +1176,7 @@
       "winner": "No",
       "margin": 1855,
       "margin_pct": 13.14204746723344,
-      "color": "#dc2626"
+      "color": "#e93a2d"
     },
     {
       "locality": "NEWPORT NEWS CITY",
@@ -1190,7 +1190,7 @@
       "winner": "Yes",
       "margin": 12217,
       "margin_pct": -20.747219155982,
-      "color": "#16a34a"
+      "color": "#2876b5"
     },
     {
       "locality": "NORFOLK CITY",
@@ -1204,7 +1204,7 @@
       "winner": "Yes",
       "margin": 27495,
       "margin_pct": -39.891186071817195,
-      "color": "#16a34a"
+      "color": "#08519c"
     },
     {
       "locality": "NORTHAMPTON COUNTY",
@@ -1218,7 +1218,7 @@
       "winner": "Yes",
       "margin": 756,
       "margin_pct": -12.783226242813662,
-      "color": "#16a34a"
+      "color": "#3f8fc9"
     },
     {
       "locality": "NORTHUMBERLAND COUNTY",
@@ -1232,7 +1232,7 @@
       "winner": "No",
       "margin": 888,
       "margin_pct": 12.821253248628356,
-      "color": "#dc2626"
+      "color": "#e93a2d"
     },
     {
       "locality": "NORTON CITY",
@@ -1246,7 +1246,7 @@
       "winner": "No",
       "margin": 224,
       "margin_pct": 21.013133208255162,
-      "color": "#dc2626"
+      "color": "#cb181d"
     },
     {
       "locality": "NOTTOWAY COUNTY",
@@ -1260,7 +1260,7 @@
       "winner": "No",
       "margin": 1290,
       "margin_pct": 24.961300309597522,
-      "color": "#dc2626"
+      "color": "#cb181d"
     },
     {
       "locality": "ORANGE COUNTY",
@@ -1274,7 +1274,7 @@
       "winner": "No",
       "margin": 1321,
       "margin_pct": 7.520637631653856,
-      "color": "#dc2626"
+      "color": "#f7634b"
     },
     {
       "locality": "PAGE COUNTY",
@@ -1288,7 +1288,7 @@
       "winner": "No",
       "margin": 3727,
       "margin_pct": 39.28533783071572,
-      "color": "#dc2626"
+      "color": "#a50f15"
     },
     {
       "locality": "PATRICK COUNTY",
@@ -1302,7 +1302,7 @@
       "winner": "No",
       "margin": 3528,
       "margin_pct": 50.87972310354773,
-      "color": "#dc2626"
+      "color": "#67000d"
     },
     {
       "locality": "PETERSBURG CITY",
@@ -1316,7 +1316,7 @@
       "winner": "Yes",
       "margin": 3597,
       "margin_pct": -35.56808068822308,
-      "color": "#16a34a"
+      "color": "#08519c"
     },
     {
       "locality": "PITTSYLVANIA COUNTY",
@@ -1330,7 +1330,7 @@
       "winner": "No",
       "margin": 12398,
       "margin_pct": 47.151441393473796,
-      "color": "#dc2626"
+      "color": "#67000d"
     },
     {
       "locality": "POQUOSON CITY",
@@ -1344,7 +1344,7 @@
       "winner": "No",
       "margin": 917,
       "margin_pct": 14.397864656932013,
-      "color": "#dc2626"
+      "color": "#e93a2d"
     },
     {
       "locality": "PORTSMOUTH CITY",
@@ -1358,7 +1358,7 @@
       "winner": "Yes",
       "margin": 6453,
       "margin_pct": -19.852330410706045,
-      "color": "#16a34a"
+      "color": "#3f8fc9"
     },
     {
       "locality": "POWHATAN COUNTY",
@@ -1372,7 +1372,7 @@
       "winner": "No",
       "margin": 3664,
       "margin_pct": 21.540270429159317,
-      "color": "#dc2626"
+      "color": "#cb181d"
     },
     {
       "locality": "PRINCE EDWARD COUNTY",
@@ -1386,7 +1386,7 @@
       "winner": "No",
       "margin": 105,
       "margin_pct": 1.329282187618686,
-      "color": "#dc2626"
+      "color": "#fcae91"
     },
     {
       "locality": "PRINCE GEORGE COUNTY",
@@ -1400,7 +1400,7 @@
       "winner": "No",
       "margin": 2169,
       "margin_pct": 16.488027366020525,
-      "color": "#dc2626"
+      "color": "#e93a2d"
     },
     {
       "locality": "PRINCE WILLIAM COUNTY",
@@ -1414,7 +1414,7 @@
       "winner": "Yes",
       "margin": 46864,
       "margin_pct": -25.53033852322376,
-      "color": "#16a34a"
+      "color": "#2876b5"
     },
     {
       "locality": "PULASKI COUNTY",
@@ -1428,7 +1428,7 @@
       "winner": "No",
       "margin": 3820,
       "margin_pct": 29.53912774512836,
-      "color": "#dc2626"
+      "color": "#cb181d"
     },
     {
       "locality": "RADFORD CITY",
@@ -1442,7 +1442,7 @@
       "winner": "Yes",
       "margin": 1191,
       "margin_pct": -23.29356542147467,
-      "color": "#16a34a"
+      "color": "#2876b5"
     },
     {
       "locality": "RAPPAHANNOCK COUNTY",
@@ -1456,7 +1456,7 @@
       "winner": "Yes",
       "margin": 40,
       "margin_pct": -0.9722897423432183,
-      "color": "#16a34a"
+      "color": "#c7ddf0"
     },
     {
       "locality": "RICHMOND CITY",
@@ -1470,7 +1470,7 @@
       "winner": "Yes",
       "margin": 63900,
       "margin_pct": -66.487701335997,
-      "color": "#16a34a"
+      "color": "#08306b"
     },
     {
       "locality": "RICHMOND COUNTY",
@@ -1484,7 +1484,7 @@
       "winner": "No",
       "margin": 751,
       "margin_pct": 22.73690584317287,
-      "color": "#dc2626"
+      "color": "#cb181d"
     },
     {
       "locality": "ROANOKE CITY",
@@ -1498,7 +1498,7 @@
       "winner": "Yes",
       "margin": 10635,
       "margin_pct": -32.78258993249283,
-      "color": "#16a34a"
+      "color": "#08519c"
     },
     {
       "locality": "ROANOKE COUNTY",
@@ -1512,7 +1512,7 @@
       "winner": "No",
       "margin": 2730,
       "margin_pct": 6.144496961512492,
-      "color": "#dc2626"
+      "color": "#f7634b"
     },
     {
       "locality": "ROCKBRIDGE COUNTY",
@@ -1526,7 +1526,7 @@
       "winner": "No",
       "margin": 1959,
       "margin_pct": 19.14020517830972,
-      "color": "#dc2626"
+      "color": "#e93a2d"
     },
     {
       "locality": "ROCKINGHAM COUNTY",
@@ -1540,7 +1540,7 @@
       "winner": "No",
       "margin": 10095,
       "margin_pct": 26.763699992046448,
-      "color": "#dc2626"
+      "color": "#cb181d"
     },
     {
       "locality": "RUSSELL COUNTY",
@@ -1554,7 +1554,7 @@
       "winner": "No",
       "margin": 5716,
       "margin_pct": 63.652561247216035,
-      "color": "#dc2626"
+      "color": "#67000d"
     },
     {
       "locality": "SALEM CITY",
@@ -1568,7 +1568,7 @@
       "winner": "No",
       "margin": 379,
       "margin_pct": 3.869321082184788,
-      "color": "#dc2626"
+      "color": "#fcae91"
     },
     {
       "locality": "SCOTT COUNTY",
@@ -1582,7 +1582,7 @@
       "winner": "No",
       "margin": 4362,
       "margin_pct": 58.7712206952304,
-      "color": "#dc2626"
+      "color": "#67000d"
     },
     {
       "locality": "SHENANDOAH COUNTY",
@@ -1596,7 +1596,7 @@
       "winner": "No",
       "margin": 4517,
       "margin_pct": 24.29408917334481,
-      "color": "#dc2626"
+      "color": "#cb181d"
     },
     {
       "locality": "SMYTH COUNTY",
@@ -1610,7 +1610,7 @@
       "winner": "No",
       "margin": 4711,
       "margin_pct": 46.77787707278324,
-      "color": "#dc2626"
+      "color": "#67000d"
     },
     {
       "locality": "SOUTHAMPTON COUNTY",
@@ -1624,7 +1624,7 @@
       "winner": "No",
       "margin": 2026,
       "margin_pct": 26.671932596103215,
-      "color": "#dc2626"
+      "color": "#cb181d"
     },
     {
       "locality": "SPOTSYLVANIA COUNTY",
@@ -1638,7 +1638,7 @@
       "winner": "Yes",
       "margin": 4731,
       "margin_pct": -7.525889633011469,
-      "color": "#16a34a"
+      "color": "#5b9fd0"
     },
     {
       "locality": "STAFFORD COUNTY",
@@ -1652,7 +1652,7 @@
       "winner": "Yes",
       "margin": 8624,
       "margin_pct": -12.727272727272727,
-      "color": "#16a34a"
+      "color": "#3f8fc9"
     },
     {
       "locality": "STAUNTON CITY",
@@ -1666,7 +1666,7 @@
       "winner": "Yes",
       "margin": 3349,
       "margin_pct": -29.915140687807057,
-      "color": "#16a34a"
+      "color": "#2876b5"
     },
     {
       "locality": "SUFFOLK CITY",
@@ -1680,7 +1680,7 @@
       "winner": "Yes",
       "margin": 3860,
       "margin_pct": -8.479416545845964,
-      "color": "#16a34a"
+      "color": "#5b9fd0"
     },
     {
       "locality": "SURRY COUNTY",
@@ -1694,7 +1694,7 @@
       "winner": "No",
       "margin": 461,
       "margin_pct": 13.018921208698108,
-      "color": "#dc2626"
+      "color": "#e93a2d"
     },
     {
       "locality": "SUSSEX COUNTY",
@@ -1708,7 +1708,7 @@
       "winner": "No",
       "margin": 575,
       "margin_pct": 15.494475882511452,
-      "color": "#dc2626"
+      "color": "#e93a2d"
     },
     {
       "locality": "TAZEWELL COUNTY",
@@ -1722,7 +1722,7 @@
       "winner": "No",
       "margin": 7360,
       "margin_pct": 55.92705167173252,
-      "color": "#dc2626"
+      "color": "#67000d"
     },
     {
       "locality": "VIRGINIA BEACH CITY",
@@ -1736,7 +1736,7 @@
       "winner": "Yes",
       "margin": 37611,
       "margin_pct": -20.202611605584174,
-      "color": "#16a34a"
+      "color": "#2876b5"
     },
     {
       "locality": "WARREN COUNTY",
@@ -1750,7 +1750,7 @@
       "winner": "No",
       "margin": 2843,
       "margin_pct": 16.805580185612108,
-      "color": "#dc2626"
+      "color": "#e93a2d"
     },
     {
       "locality": "WASHINGTON COUNTY",
@@ -1764,7 +1764,7 @@
       "winner": "No",
       "margin": 8367,
       "margin_pct": 39.916988693287536,
-      "color": "#dc2626"
+      "color": "#a50f15"
     },
     {
       "locality": "WAYNESBORO CITY",
@@ -1778,7 +1778,7 @@
       "winner": "Yes",
       "margin": 1169,
       "margin_pct": -12.841920246072725,
-      "color": "#16a34a"
+      "color": "#3f8fc9"
     },
     {
       "locality": "WESTMORELAND COUNTY",
@@ -1792,7 +1792,7 @@
       "winner": "No",
       "margin": 593,
       "margin_pct": 6.771725476761448,
-      "color": "#dc2626"
+      "color": "#f7634b"
     },
     {
       "locality": "WILLIAMSBURG CITY",
@@ -1806,7 +1806,7 @@
       "winner": "Yes",
       "margin": 4086,
       "margin_pct": -55.21621621621622,
-      "color": "#16a34a"
+      "color": "#08306b"
     },
     {
       "locality": "WINCHESTER CITY",
@@ -1820,7 +1820,7 @@
       "winner": "Yes",
       "margin": 2899,
       "margin_pct": -30.955686065136145,
-      "color": "#16a34a"
+      "color": "#08519c"
     },
     {
       "locality": "WISE COUNTY",
@@ -1834,7 +1834,7 @@
       "winner": "No",
       "margin": 5355,
       "margin_pct": 48.6950986632718,
-      "color": "#dc2626"
+      "color": "#67000d"
     },
     {
       "locality": "WYTHE COUNTY",
@@ -1848,7 +1848,7 @@
       "winner": "No",
       "margin": 4920,
       "margin_pct": 44.541010320478,
-      "color": "#dc2626"
+      "color": "#67000d"
     },
     {
       "locality": "YORK COUNTY",
@@ -1862,7 +1862,7 @@
       "winner": "Yes",
       "margin": 1928,
       "margin_pct": -5.791181064520004,
-      "color": "#16a34a"
+      "color": "#5b9fd0"
     }
   ]
 }

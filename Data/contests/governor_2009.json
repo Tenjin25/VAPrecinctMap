@@ -46,7 +46,7 @@
       "winner": "Democratic",
       "margin": 9058,
       "margin_pct": -25.71177155184649,
-      "color": "#3182bd"
+      "color": "#2876b5"
     },
     {
       "county": "ALLEGHANY COUNTY",
@@ -59,7 +59,7 @@
       "winner": "Democratic",
       "margin": 1173,
       "margin_pct": -22.51439539347409,
-      "color": "#3182bd"
+      "color": "#2876b5"
     },
     {
       "county": "AMELIA COUNTY",
@@ -137,7 +137,7 @@
       "winner": "Democratic",
       "margin": 493,
       "margin_pct": -26.998904709748082,
-      "color": "#3182bd"
+      "color": "#2876b5"
     },
     {
       "county": "BEDFORD CITY",
@@ -280,7 +280,7 @@
       "winner": "Republican",
       "margin": 854,
       "margin_pct": 13.002436053593177,
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "CARROLL COUNTY",
@@ -306,7 +306,7 @@
       "winner": "Democratic",
       "margin": 369,
       "margin_pct": -17.154811715481173,
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     {
       "county": "CHARLOTTE COUNTY",
@@ -449,7 +449,7 @@
       "winner": "Republican",
       "margin": 1095,
       "margin_pct": 10.029309397325518,
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "DICKENSON COUNTY",
@@ -514,7 +514,7 @@
       "winner": "Republican",
       "margin": 376,
       "margin_pct": 6.063538139009837,
-      "color": "#fb6a4a"
+      "color": "#f7634b"
     },
     {
       "county": "FAIRFAX COUNTY",
@@ -540,7 +540,7 @@
       "winner": "Democratic",
       "margin": 1255,
       "margin_pct": -29.973728206352995,
-      "color": "#3182bd"
+      "color": "#2876b5"
     },
     {
       "county": "FAUQUIER COUNTY",
@@ -592,7 +592,7 @@
       "winner": "Democratic",
       "margin": 203,
       "margin_pct": -9.103139013452914,
-      "color": "#9ecae1"
+      "color": "#5b9fd0"
     },
     {
       "county": "FRANKLIN COUNTY",
@@ -631,7 +631,7 @@
       "winner": "Democratic",
       "margin": 87,
       "margin_pct": -1.9083132265847773,
-      "color": "#c6dbef"
+      "color": "#9ecae1"
     },
     {
       "county": "GALAX CITY",
@@ -722,7 +722,7 @@
       "winner": "Democratic",
       "margin": 143,
       "margin_pct": -5.278700627537837,
-      "color": "#c6dbef"
+      "color": "#9ecae1"
     },
     {
       "county": "HALIFAX COUNTY",
@@ -748,7 +748,7 @@
       "winner": "Democratic",
       "margin": 5137,
       "margin_pct": -15.903040059439045,
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     {
       "county": "HANOVER COUNTY",
@@ -774,7 +774,7 @@
       "winner": "Republican",
       "margin": 1026,
       "margin_pct": 15.505516094907057,
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "HENRICO COUNTY",
@@ -787,7 +787,7 @@
       "winner": "Republican",
       "margin": 11042,
       "margin_pct": 12.548297649893177,
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "HENRY COUNTY",
@@ -813,7 +813,7 @@
       "winner": "Republican",
       "margin": 114,
       "margin_pct": 10.142348754448399,
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "HOPEWELL CITY",
@@ -865,7 +865,7 @@
       "winner": "Republican",
       "margin": 356,
       "margin_pct": 17.835671342685373,
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "KING GEORGE COUNTY",
@@ -930,7 +930,7 @@
       "winner": "Democratic",
       "margin": 319,
       "margin_pct": -21.196013289036543,
-      "color": "#3182bd"
+      "color": "#2876b5"
     },
     {
       "county": "LOUDOUN COUNTY",
@@ -1034,7 +1034,7 @@
       "winner": "Democratic",
       "margin": 113,
       "margin_pct": -3.479064039408867,
-      "color": "#c6dbef"
+      "color": "#9ecae1"
     },
     {
       "county": "MATHEWS COUNTY",
@@ -1086,7 +1086,7 @@
       "winner": "Republican",
       "margin": 1923,
       "margin_pct": 9.215066129959746,
-      "color": "#fb6a4a"
+      "color": "#f7634b"
     },
     {
       "county": "NELSON COUNTY",
@@ -1099,7 +1099,7 @@
       "winner": "Republican",
       "margin": 372,
       "margin_pct": 7.441488297659532,
-      "color": "#fb6a4a"
+      "color": "#f7634b"
     },
     {
       "county": "NEW KENT COUNTY",
@@ -1138,7 +1138,7 @@
       "winner": "Democratic",
       "margin": 8112,
       "margin_pct": -20.286085825747723,
-      "color": "#3182bd"
+      "color": "#2876b5"
     },
     {
       "county": "NORTHAMPTON COUNTY",
@@ -1190,7 +1190,7 @@
       "winner": "Republican",
       "margin": 692,
       "margin_pct": 16.698841698841697,
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "ORANGE COUNTY",
@@ -1281,7 +1281,7 @@
       "winner": "Democratic",
       "margin": 4300,
       "margin_pct": -19.578381823976688,
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     {
       "county": "POWHATAN COUNTY",
@@ -1307,7 +1307,7 @@
       "winner": "Republican",
       "margin": 502,
       "margin_pct": 10.027966440271674,
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "PRINCE GEORGE COUNTY",
@@ -1333,7 +1333,7 @@
       "winner": "Republican",
       "margin": 13146,
       "margin_pct": 17.54203362690152,
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "PULASKI COUNTY",
@@ -1359,7 +1359,7 @@
       "winner": "Republican",
       "margin": 263,
       "margin_pct": 9.234550561797752,
-      "color": "#fb6a4a"
+      "color": "#f7634b"
     },
     {
       "county": "RAPPAHANNOCK COUNTY",
@@ -1372,7 +1372,7 @@
       "winner": "Republican",
       "margin": 447,
       "margin_pct": 15.499306518723992,
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "RICHMOND CITY",
@@ -1411,7 +1411,7 @@
       "winner": "Democratic",
       "margin": 802,
       "margin_pct": -3.877955611430782,
-      "color": "#c6dbef"
+      "color": "#9ecae1"
     },
     {
       "county": "ROANOKE COUNTY",
@@ -1437,7 +1437,7 @@
       "winner": "Republican",
       "margin": 1105,
       "margin_pct": 16.188104307061234,
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "ROCKINGHAM COUNTY",
@@ -1528,7 +1528,7 @@
       "winner": "Republican",
       "margin": 981,
       "margin_pct": 19.6003996003996,
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "SPOTSYLVANIA COUNTY",
@@ -1567,7 +1567,7 @@
       "winner": "Republican",
       "margin": 1088,
       "margin_pct": 17.14465805231642,
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "SUFFOLK CITY",
@@ -1580,7 +1580,7 @@
       "winner": "Republican",
       "margin": 2297,
       "margin_pct": 11.538654744562214,
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "SURRY COUNTY",
@@ -1593,7 +1593,7 @@
       "winner": "Democratic",
       "margin": 178,
       "margin_pct": -7.438361888842457,
-      "color": "#9ecae1"
+      "color": "#5b9fd0"
     },
     {
       "county": "SUSSEX COUNTY",
@@ -1684,7 +1684,7 @@
       "winner": "Republican",
       "margin": 711,
       "margin_pct": 17.194679564691658,
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "WILLIAMSBURG CITY",
@@ -1697,7 +1697,7 @@
       "winner": "Democratic",
       "margin": 326,
       "margin_pct": -9.343651476067642,
-      "color": "#9ecae1"
+      "color": "#5b9fd0"
     },
     {
       "county": "WINCHESTER CITY",

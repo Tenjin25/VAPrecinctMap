@@ -82,6 +82,12 @@ def build_current_to_block_weights(args: argparse.Namespace):
         crs=5070,
     )
     targets = current[["county_norm", "prec_id", "geometry"]].copy()
+    # Richmond County's August 2024 registration roll still lists 5-1 and
+    # 5-2 separately. The September roll lists only 5-1 with their combined
+    # registration. The 2026 returns use 5-1, but the GIS still draws both.
+    # https://www.elections.virginia.gov/media/registration-statistics/2024/08/pdf/Daily_Registrant_Count_By_Locality_2024_09_01_054214.pdf#page=109
+    former_richmond_502 = targets["county_norm"].eq("RICHMOND COUNTY") & targets["prec_id"].eq("502")
+    targets.loc[former_richmond_502, "prec_id"] = "501"
     targets["target"] = targets.apply(lambda row: crosswalk.key_text(crosswalk.geometry_key(row)), axis=1)
     targets["updated_county_fips"] = targets["county_norm"].map(county_updates)
     joined = crosswalk.gpd.sjoin(

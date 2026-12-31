@@ -1,5 +1,10 @@
 # Change history
 
+## 2026-12-30: 2026 U.S. Senate House district reaggregation
+
+- Assign Earlysville precinct 603 to HD-55. The early vote filter previously treated its name as a countywide early vote label.
+- Assign Norfolk State precinct 416 to HD-92 using the 2025 Chesterfield precinct assignment. [Norfolk council minutes](https://www.norfolk.gov/AgendaCenter/ViewFile/Minutes/_04282026-1297) document that the campus precinct was formed from Chesterfield voters.
+
 ## 2026-12-18: Hanover congressional split correction
 
 - Official 2021 block assignments put Hanover County in VA-01 and VA-05. The precinct/district polygon overlay also gave small slivers of Hanover precincts 301, 403, and 404 to VA-04. The builder now filters those slivers against the official block assignments.

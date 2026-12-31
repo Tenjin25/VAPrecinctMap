@@ -189,14 +189,13 @@ def is_non_geographic_precinct(precinct_raw: str) -> bool:
     tokens = (
         "ABSENTEE",
         "PROVISIONAL",
-        "EARLY",
         "MAIL",
         "CURBSIDE",
         "ONE STOP",
         "OS ",
         "OS-",
     )
-    return any(t in p for t in tokens)
+    return bool(re.search(r"\bEARLY\b", p)) or any(t in p for t in tokens)
 
 
 def normalize_locality_key(raw: str) -> str:
@@ -1349,9 +1348,17 @@ def build_district_contests(
                                     assignment_years.append(2023)
                                 for assignment_year in assignment_years:
                                     year_sources = explicit_overrides.get("by_year", {}).get(assignment_year, {})
+                                    assignment_code = prec_code
+                                    # Norfolk created precinct 416 in 2026 from campus
+                                    # residents previously assigned to Chesterfield (405).
+                                    # https://www.norfolk.gov/AgendaCenter/ViewFile/Minutes/_04282026-1297
+                                    if (scope, year, assignment_year, county, prec_code) == (
+                                        "state_house", 2026, 2025, "NORFOLK CITY", "416"
+                                    ):
+                                        assignment_code = "405"
                                     splits = resolve_precinct_splits(
                                         county,
-                                        prec_code,
+                                        assignment_code,
                                         year_sources.get(scope, {}),
                                         explicit_year_code_index.get(assignment_year, {}).get(scope, {}),
                                     )

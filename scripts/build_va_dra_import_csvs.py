@@ -56,10 +56,13 @@ def build_current_to_block_weights(args: argparse.Namespace):
     norfolk = crosswalk.gpd.read_file(args.norfolk_state_precinct).to_crs(5070)
     # Russell County retired Copper Creek (102) and split it between 101 and 103.
     russell = crosswalk.gpd.read_file(args.russell_precinct_split).to_crs(5070)
+    rockbridge = crosswalk.gpd.read_file(args.rockbridge_precincts).to_crs(5070)
+    highland = crosswalk.gpd.read_file(args.highland_precincts).to_crs(5070)
+    county_updates = {"ROCKBRIDGE COUNTY": "51163", "HIGHLAND COUNTY": "51091"}
     retired_geometry = current["county_norm"].eq("RUSSELL COUNTY") & current["prec_id"].isin({"101", "102", "103"})
-    current = current.loc[~retired_geometry]
+    current = current.loc[~retired_geometry & ~current["county_norm"].isin(county_updates)]
     current = crosswalk.gpd.GeoDataFrame(
-        crosswalk.pd.concat([norfolk, russell, current], ignore_index=True), crs=5070,
+        crosswalk.pd.concat([norfolk, russell, rockbridge, highland, current], ignore_index=True), crs=5070,
     )
     population = crosswalk.read_block_population(args.pl94, args.block_population)
     blocks = crosswalk.gpd.read_file(
@@ -76,12 +79,17 @@ def build_current_to_block_weights(args: argparse.Namespace):
     )
     targets = current[["county_norm", "prec_id", "geometry"]].copy()
     targets["target"] = targets.apply(lambda row: crosswalk.key_text(crosswalk.geometry_key(row)), axis=1)
+    targets["updated_county_fips"] = targets["county_norm"].map(county_updates)
     joined = crosswalk.gpd.sjoin(
         block_points,
-        targets[["target", "geometry"]],
+        targets[["target", "updated_county_fips", "geometry"]],
         how="left",
         predicate="within",
     )
+    # County border differences in the newer files must not capture neighboring blocks.
+    joined = joined.loc[
+        joined["updated_county_fips"].isna() | joined["geoid"].str[:5].eq(joined["updated_county_fips"])
+    ]
     joined = joined.sort_values(["geoid", "index_right"], kind="stable").drop_duplicates("geoid", keep="first")
     joined = joined.drop(columns=["index_right"]).merge(
         population.rename(columns={"block_geoid20": "geoid"}),
@@ -189,6 +197,8 @@ def main() -> int:
     parser.add_argument("--current-precincts", type=Path, default=root / "Data/va_precincts_current.geojson")
     parser.add_argument("--norfolk-state-precinct", type=Path, default=root / "Data/dra/2026/norfolk_state_precinct_416.geojson")
     parser.add_argument("--russell-precinct-split", type=Path, default=root / "Data/dra/2026/russell_county_precinct_split.geojson")
+    parser.add_argument("--rockbridge-precincts", type=Path, default=root / "Data/dra/2026/rockbridge_county_precincts.geojson")
+    parser.add_argument("--highland-precincts", type=Path, default=root / "Data/dra/2026/highland_county_precincts.geojson")
     parser.add_argument("--tabblocks", type=Path, default=root / "Data/tl_2020_51_tabblock20.zip")
     parser.add_argument("--pl94", type=Path, default=root / "Data/va2020.pl.zip")
     parser.add_argument("--block-population", type=Path, default=root / "Data/va_2020_block_population.csv")

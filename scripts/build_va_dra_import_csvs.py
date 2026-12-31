@@ -50,6 +50,13 @@ def largest_remainder(total: int, weights: list[tuple[str, float]]) -> dict[str,
 
 def build_current_to_block_weights(args: argparse.Namespace):
     current = crosswalk.gpd.read_file(args.current_precincts).to_crs(5070)
+    # Norfolk City's 2026 precinct 416 was drawn out of Chesterfield after
+    # the statewide geometry snapshot. Its newer polygon takes precedence.
+    # https://gisshare.norfolk.gov/pubserver/rest/services/InteractiveMapper/InteractiveMapper/MapServer/9
+    supplement = crosswalk.gpd.read_file(args.norfolk_state_precinct).to_crs(5070)
+    current = crosswalk.gpd.GeoDataFrame(
+        crosswalk.pd.concat([supplement, current], ignore_index=True), crs=5070,
+    )
     population = crosswalk.read_block_population(args.pl94, args.block_population)
     blocks = crosswalk.gpd.read_file(
         crosswalk.shapefile_uri(args.tabblocks),
@@ -176,6 +183,7 @@ def main() -> int:
     parser.add_argument("--input", type=Path, required=True, help="OpenElections-style precinct CSV")
     parser.add_argument("--output-dir", type=Path, default=root / "Data/dra/2026")
     parser.add_argument("--current-precincts", type=Path, default=root / "Data/va_precincts_current.geojson")
+    parser.add_argument("--norfolk-state-precinct", type=Path, default=root / "Data/dra/2026/norfolk_state_precinct_416.geojson")
     parser.add_argument("--tabblocks", type=Path, default=root / "Data/tl_2020_51_tabblock20.zip")
     parser.add_argument("--pl94", type=Path, default=root / "Data/va2020.pl.zip")
     parser.add_argument("--block-population", type=Path, default=root / "Data/va_2020_block_population.csv")

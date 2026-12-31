@@ -58,11 +58,15 @@ def build_current_to_block_weights(args: argparse.Namespace):
     russell = crosswalk.gpd.read_file(args.russell_precinct_split).to_crs(5070)
     rockbridge = crosswalk.gpd.read_file(args.rockbridge_precincts).to_crs(5070)
     highland = crosswalk.gpd.read_file(args.highland_precincts).to_crs(5070)
-    county_updates = {"ROCKBRIDGE COUNTY": "51163", "HIGHLAND COUNTY": "51091"}
+    amherst_buchanan = crosswalk.gpd.read_file(args.amherst_buchanan_precincts).to_crs(5070)
+    county_updates = {
+        "AMHERST COUNTY": "51009", "BUCHANAN COUNTY": "51027",
+        "HIGHLAND COUNTY": "51091", "ROCKBRIDGE COUNTY": "51163",
+    }
     retired_geometry = current["county_norm"].eq("RUSSELL COUNTY") & current["prec_id"].isin({"101", "102", "103"})
     current = current.loc[~retired_geometry & ~current["county_norm"].isin(county_updates)]
     current = crosswalk.gpd.GeoDataFrame(
-        crosswalk.pd.concat([norfolk, russell, rockbridge, highland, current], ignore_index=True), crs=5070,
+        crosswalk.pd.concat([norfolk, russell, rockbridge, highland, amherst_buchanan, current], ignore_index=True), crs=5070,
     )
     population = crosswalk.read_block_population(args.pl94, args.block_population)
     blocks = crosswalk.gpd.read_file(
@@ -199,6 +203,7 @@ def main() -> int:
     parser.add_argument("--russell-precinct-split", type=Path, default=root / "Data/dra/2026/russell_county_precinct_split.geojson")
     parser.add_argument("--rockbridge-precincts", type=Path, default=root / "Data/dra/2026/rockbridge_county_precincts.geojson")
     parser.add_argument("--highland-precincts", type=Path, default=root / "Data/dra/2026/highland_county_precincts.geojson")
+    parser.add_argument("--amherst-buchanan-precincts", type=Path, default=root / "Data/dra/2026/amherst_buchanan_county_precincts.geojson")
     parser.add_argument("--tabblocks", type=Path, default=root / "Data/tl_2020_51_tabblock20.zip")
     parser.add_argument("--pl94", type=Path, default=root / "Data/va2020.pl.zip")
     parser.add_argument("--block-population", type=Path, default=root / "Data/va_2020_block_population.csv")
